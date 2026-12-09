@@ -1,0 +1,21 @@
+# Generated files and local environment
+node_modules/
+dist/
+.tmp/
+test-results/
+.env
+.env.*
+!.env.example
+
+# Local planning, requirements and tooling
+/.agents/
+/.codex/
+/.impeccable/
+/data/
+/docs/
+/demo/
+/tests/
+/PRODUCT.md
+/DESIGN.md
+/scripts/seed.mjs
+/scripts/e2e.mjs
